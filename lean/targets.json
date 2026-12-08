@@ -24,6 +24,30 @@
           "value": "该结论对每个正整数模数统一给出 A281183 尾部的周期界，界只取决于该模数的欧拉函数值。"
         }
       },
+      "review": {
+        "boundary_cases": "Index 0 contributes 1. Modulus 1 is included. Modulus 2, higher powers of two, odd prime powers and mixed moduli are covered.",
+        "correspondence": {
+          "conclusion": "For each k there is an onset after which the totient-square shift preserves the residue.",
+          "correspondence": "The final Lean shift is a period and divides itself. A smaller specified period dividing the shift implies the same identity by repeated steps. The construction fixes a single sequence at all indices.",
+          "definitions": "H is the zero-constant primitive of C cubed, C is the formal cosh of H, and the integer a(n) is the even factorial-scaled coefficient of C squared.",
+          "hypotheses": "Natural n starts at zero. The integer modulus k ranges over all positive values.",
+          "reviewer": "site-review-NAJ1EKfwLdboZWZ4DW2v3SYjFwa9V3BOrFN3rgLadGg",
+          "scope": "The dated all-moduli claim is the registered conjecture. Su Proposition 3.5 concerns the earlier derivative formula, Proposition 3.6 certifies the mod-11 period 25 from index one, and Proposition 3.4 states a precise row relation related to the informal layout observation.",
+          "source_statement": "A281183 %C dated February 16, 2026, with the source sequence given by %N, %F, %e and %O."
+        },
+        "dependencies": "The adapter and exact target compiled with Lean 4.35.0 using the fixed TrureTuring revision 2c59c13aa5f9f7bccf16b802de9a1d3fc22cc71f and cached packages at the pinned revisions. Iff.rfl relates the deployed target and the upstream claim.",
+        "domains": "Q[[x]] for the formal series, natural indices and positive natural moduli, and integers for residues before reduction.",
+        "evidence": {
+          "audit_sha256": "d1fe2ad275357a76e5527f3412f97454b2cd5f01dbb9f144dda962ef2be6fa4a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8a5f72101054c4058e084793247d2cdddaddbb9cfc340c8be711b7047eccb77f"
+        },
+        "nonvacuity": "Formal coefficient recursion gives uniqueness from H(0)=0. The fixed Lean result supplies actual series and integer witnesses and a tail onset for each modulus.",
+        "preparer": "site-publication-b20039cfca8463142764f7e10192a1bcd84ed420",
+        "reviewer": "site-review-NAJ1EKfwLdboZWZ4DW2v3SYjFwa9V3BOrFN3rgLadGg",
+        "source_sha256": "9edfdf7656deb2dc211574b7f0369ba71c0bd06b3d6366201632e396023ed7bc",
+        "target_digest": "7c4c906dada1708989ca5e6407b10c2e1040eed0b2a181a4866a719a5a6463a7"
+      },
       "source": {
         "authors": [
           "Peter Bala"
@@ -34,7 +58,7 @@
         "revision": "b20039cfca8463142764f7e10192a1bcd84ed420",
         "sha256": "9edfdf7656deb2dc211574b7f0369ba71c0bd06b3d6366201632e396023ed7bc"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7c4c906dada1708989ca5e6407b10c2e1040eed0b2a181a4866a719a5a6463a7"
     }
   }
