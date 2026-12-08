@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "C(0)=1 and H starts with x, in agreement with the OEIS expansion.",
+      "clause": "formal-primitive",
+      "conclusion": "H is the formal integral of C^3 and C equals cosh H.",
+      "definitions": "Zero-constant primitive and cosh defined by half the sum of the two exponentials.",
+      "dependencies": "OEIS A281183 %N and %F items (3.a–c), and OEIS A281181 %N. The Lean construction uses the polynomial derivation flow.",
+      "hypotheses": "The zero constant makes substitution of H and −H well-defined in formal power series.",
+      "nonvacuity": "Over Q the coefficient of H at degree j+1 is determined by lower degrees via the derivative, and the fixed Lean proof constructs both series.",
+      "quantifiers": "The two rational formal series are existential witnesses and define C by the source equation.",
+      "scope_and_credit": "This clause fixes the observed sequence used in the dated periodicity conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree zero gives a(0)=1 and the following values are 2, 32 and 1376.",
+      "clause": "integer-egf",
+      "conclusion": "The integer witnesses coincide with the source exponential generating coefficients at all indices.",
+      "definitions": "The observable is C squared, and the ordinary coefficient at degree 2n is multiplied by (2n) factorial.",
+      "dependencies": "OEIS A281183 %e and Manyama’s factorial-scaled %F. Su v1 §2 and Corollary 3.3 identify the same sequence as b_{2,2}.",
+      "hypotheses": "Natural indices include zero, as specified by A281183 offset 0,2.",
+      "nonvacuity": "The integral derivation iterates supply the integer coefficients and the source equation fixes the sequence.",
+      "quantifiers": "One integer sequence is constructed, with the coefficient identity at each natural index.",
+      "scope_and_credit": "The identification concerns A281183. A281181 uses C and A281184 uses C cubed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Modulus one is included and trivial. Modulus two is included and its prescribed step is one.",
+      "clause": "tail-period",
+      "conclusion": "The shift by the totient square gives a tail period. Any divisor period from the original claim yields that shift by iteration.",
+      "definitions": "Nat.totient is Euler’s totient, and Int.ModEq expresses the integer congruence.",
+      "dependencies": "The fixed formal proof handles odd prime powers and powers of two and uses totient divisibility to assemble all moduli.",
+      "hypotheses": "The sole restriction on k is positivity. It can be prime, a prime power, or composite.",
+      "nonvacuity": "The same constructed sequence works for every k, and the formal proof gives a finite tail threshold.",
+      "quantifiers": "For every positive k there is a possibly k-dependent N with the identity at all n at least N.",
+      "scope_and_credit": "This is the full February 16, 2026 A281183 %C. The mod-11 example, the layout observation, and the December 22, 2025 derivative identity have their own source locations.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8a5f72101054c4058e084793247d2cdddaddbb9cfc340c8be711b7047eccb77f",
+  "repository": "lean4human/L4H-20261208-034010-C9F4-BalaA281183TotientSquarePeriod",
+  "reviewer_operation": "site-review-NAJ1EKfwLdboZWZ4DW2v3SYjFwa9V3BOrFN3rgLadGg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source NAME and FORMULA determine C squared with its factorial-scaled even coefficients, and the zero offset is explicit. The dated Bala COMMENT universally quantifies over every positive modulus. The frozen proposition preserves the same sequence, scope and shift, with existence and integrality witnessed. The published all-modulus result is the a=4, observable exponent 2 instance of Su Theorem 3.2 via Corollary 3.3. For moduli at least three its shift phi(k)^2/2 implies the original shift by doubling. Moduli one and two have shift one. Proposition 3.5, the mod-11 certificate, and the informal layout are independently located. Bala’s 2026 conjecture, Su’s published follow-up and the pinned Lean formalization receive distinct credit.",
+  "source_digest": "9edfdf7656deb2dc211574b7f0369ba71c0bd06b3d6366201632e396023ed7bc",
+  "target_id": "proposition"
+}
